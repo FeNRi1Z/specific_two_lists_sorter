@@ -11,5 +11,21 @@ This project implements a function with interface **merge(int[] collection_1, in
 
 ### Clone repository
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/FeNRi1Z/specific_two_lists_sorter.git
 cd lists_sorter
+```
+
+### Install Dependencies
+```bash
+npm install
+```
+
+### Compile to .js (optional)
+```bash
+npm run build
+```
+
+### Run Unit Tests with .ts
+```bash
+npm run test
+```
